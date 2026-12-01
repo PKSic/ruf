@@ -22,12 +22,13 @@ html {
 
 body {
   font-family: "Segoe UI", Arial, sans-serif;
-  background-color: var(--black);
-  color: var(--white);
+  background-color: var(--white);
+  color: var(--black);
   min-height: 100vh;
   display: flex;
   flex-direction: column;
   line-height: 1.6;
+  color-scheme: light;
 }
 
 .container {
@@ -42,8 +43,8 @@ main {
 }
 
 .header {
-  background: var(--black);
-  border-bottom: 3px solid var(--green);
+  background: var(--white);
+  border-bottom: 3px solid var(--black);
   padding: 14px 0;
 }
 
@@ -56,13 +57,17 @@ main {
 }
 
 .logo {
+  display: inline-block;
+  padding: 4px 10px;
   font-size: 22px;
   font-weight: 800;
-  color: var(--green);
+  color: var(--black);
+  background: var(--green);
+  border: 2px solid var(--black);
+  box-shadow: 4px 4px 0 var(--black);
   text-decoration: none;
   text-transform: uppercase;
   letter-spacing: 1px;
-  text-shadow: 0 0 10px var(--green);
 }
 
 .nav {
@@ -77,23 +82,27 @@ main {
   font-size: 15px;
   font-weight: 700;
   font-family: inherit;
+  color: var(--black);
+  background: var(--white);
   text-transform: uppercase;
   letter-spacing: 0.5px;
   text-decoration: none;
-  border: 2px solid var(--green);
+  border: 2px solid var(--black);
   border-radius: 0;
+  box-shadow: 3px 3px 0 var(--black);
   cursor: pointer;
-  transition: background-color 0.1s, color 0.1s, border-color 0.1s;
+  transition: background-color 0.1s, color 0.1s, border-color 0.1s, box-shadow 0.1s;
 }
 
 .btn:active {
-  transform: translateY(1px);
+  transform: translate(3px, 3px);
+  box-shadow: none;
 }
 
 .btn-nav {
-  background: var(--black);
-  color: var(--green);
-  border-color: var(--green);
+  background: var(--white);
+  color: var(--black);
+  border-color: var(--black);
 }
 
 .btn-nav:hover {
@@ -103,52 +112,51 @@ main {
 
 .btn-nav.active,
 .btn-nav:active {
-  background: var(--green);
-  color: var(--black);
+  background: var(--red);
+  color: var(--white);
+  border-color: var(--black);
 }
 
 .btn-green {
   background: var(--green);
   color: var(--black);
-  border-color: var(--green);
+  border-color: var(--black);
 }
 
 .btn-green:hover {
-  background: var(--white);
-  border-color: var(--white);
-  color: var(--black);
+  background: var(--black);
+  color: var(--green);
 }
 
 .btn-red {
   background: var(--red);
   color: var(--white);
-  border-color: var(--red);
+  border-color: var(--black);
 }
 
 .btn-red:hover {
-  background: var(--white);
-  border-color: var(--white);
+  background: var(--black);
   color: var(--red);
 }
 
 .hero {
-  background: var(--black);
-  border: 3px solid var(--green);
+  background: var(--white);
+  border: 3px solid var(--black);
   padding: 40px;
   margin-top: 24px;
-  box-shadow: 0 0 24px var(--green);
+  box-shadow: 10px 10px 0 var(--green);
 }
 
 .hero h1 {
   font-size: 36px;
-  color: var(--green);
+  color: var(--black);
   text-transform: uppercase;
-  text-shadow: 0 0 12px var(--green);
+  text-shadow: 3px 3px 0 var(--green);
   margin-bottom: 10px;
 }
 
 .motto {
-  color: var(--white);
+  color: var(--black);
   font-size: 18px;
   margin-bottom: 24px;
 }
@@ -166,9 +174,11 @@ main {
 .section h1,
 .section h2 {
   font-size: 26px;
-  color: var(--green);
+  color: var(--black);
   text-transform: uppercase;
   margin-bottom: 18px;
+  padding-left: 12px;
+  border-left: 8px solid var(--red);
 }
 
 .grid-3 {
@@ -178,12 +188,13 @@ main {
 }
 
 .card {
-  background: var(--black);
-  border: 2px solid var(--green);
+  background: var(--white);
+  border: 2px solid var(--black);
   padding: 20px;
   display: flex;
   flex-direction: column;
   gap: 12px;
+  box-shadow: 5px 5px 0 var(--green);
 }
 
 .card h3 {
@@ -195,9 +206,9 @@ main {
   width: 100%;
   height: 160px;
   object-fit: cover;
-  border: 2px dashed var(--green);
-  background: var(--black);
-  color: var(--green);
+  border: 2px dashed var(--black);
+  background: var(--green);
+  color: var(--black);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -206,9 +217,13 @@ main {
 }
 
 .course-price {
+  align-self: flex-start;
+  padding: 2px 8px;
   font-size: 20px;
   font-weight: 800;
-  color: var(--green);
+  color: var(--black);
+  background: var(--green);
+  border: 2px solid var(--black);
 }
 
 .slider {
@@ -219,10 +234,11 @@ main {
 
 .slider-content {
   flex: 1;
-  background: var(--black);
-  border: 2px solid var(--green);
+  background: var(--white);
+  border: 2px solid var(--black);
   padding: 24px;
   min-height: 120px;
+  box-shadow: 5px 5px 0 var(--green);
 }
 
 .slide {
@@ -238,7 +254,7 @@ main {
 }
 
 .review-author {
-  color: var(--green);
+  color: var(--red);
   text-transform: uppercase;
 }
 
@@ -256,7 +272,7 @@ main {
 .form-group label {
   font-weight: 700;
   font-size: 14px;
-  color: var(--green);
+  color: var(--black);
   text-transform: uppercase;
 }
 
@@ -265,27 +281,27 @@ main {
   padding: 10px 12px;
   font-size: 15px;
   font-family: inherit;
-  color: var(--white);
-  background: var(--black);
-  border: 2px solid var(--green);
+  color: var(--black);
+  background: var(--white);
+  border: 2px solid var(--black);
   border-radius: 0;
 }
 
 .form-group input::placeholder {
-  color: var(--green);
-  opacity: 0.6;
+  color: var(--black);
+  opacity: 0.45;
 }
 
 .form-group input:focus,
 .form-group select:focus {
   outline: none;
   border-color: var(--red);
-  box-shadow: 0 0 0 3px var(--red);
+  box-shadow: 0 0 0 3px var(--green);
 }
 
 .form-group option {
-  background: var(--black);
-  color: var(--white);
+  background: var(--white);
+  color: var(--black);
 }
 
 .error-msg {
@@ -296,20 +312,29 @@ main {
 }
 
 .success-msg {
-  color: var(--green);
+  color: var(--black);
   font-weight: 700;
   margin-top: 4px;
+}
+
+.success-msg:not(:empty) {
+  padding: 8px 10px;
+  background: var(--green);
+  border: 2px solid var(--black);
 }
 
 .calc-result {
   font-size: 19px;
   font-weight: 700;
   padding-top: 12px;
-  border-top: 2px solid var(--green);
+  border-top: 2px solid var(--black);
 }
 
 .calc-result span {
-  color: var(--green);
+  padding: 2px 6px;
+  color: var(--black);
+  background: var(--green);
+  border: 2px solid var(--black);
 }
 
 .db-header {
@@ -327,8 +352,9 @@ main {
 
 .table-wrap {
   overflow-x: auto;
-  background: var(--black);
-  border: 2px solid var(--green);
+  background: var(--white);
+  border: 2px solid var(--black);
+  box-shadow: 5px 5px 0 var(--green);
 }
 
 .db-table {
@@ -340,7 +366,7 @@ main {
 .db-table td {
   padding: 12px 14px;
   text-align: left;
-  border-bottom: 2px solid var(--green);
+  border-bottom: 2px solid var(--black);
 }
 
 .db-table th {
@@ -369,8 +395,8 @@ main {
 }
 
 .footer {
-  background: var(--black);
-  color: var(--white);
+  background: var(--white);
+  color: var(--black);
   border-top: 3px solid var(--red);
   padding: 20px 0;
   margin-top: 40px;
@@ -385,19 +411,23 @@ main {
 }
 
 .footer a {
-  color: var(--green);
-  text-decoration: none;
+  color: var(--black);
+  text-decoration: underline;
+  text-decoration-color: var(--green);
+  text-decoration-thickness: 3px;
   font-weight: 700;
 }
 
 .footer a:hover {
   background: var(--green);
   color: var(--black);
+  text-decoration: none;
 }
 
 @media (max-width: 600px) {
   .hero {
     padding: 28px 20px;
+    box-shadow: 6px 6px 0 var(--green);
   }
 
   .hero h1 {
