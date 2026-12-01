@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PATRIK ENGLISH — Запись</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">PATRIK ENGLISH</a>
+      <nav class="nav">
+        <a href="index.html" class="btn btn-nav">Главная</a>
+        <a href="catalog.html" class="btn btn-nav">Каталог</a>
+        <a href="database.html" class="btn btn-nav">База покупок</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h1>Запись на бесплатный урок</h1>
+      <form id="enrollForm" class="card form-box" novalidate>
+        <div class="form-group">
+          <label for="fio">ФИО</label>
+          <input type="text" id="fio" placeholder="Иванов Иван Иванович">
+          <div class="error-msg" id="fioError"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Телефон</label>
+          <input type="text" id="phone" placeholder="+7(999)-999-99-99" maxlength="17">
+          <div class="error-msg" id="phoneError"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Электронная почта</label>
+          <input type="email" id="email" placeholder="example@mail.ru">
+          <div class="error-msg" id="emailError"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="course">Выбор курса</label>
+          <select id="course"></select>
+          <div class="error-msg" id="courseError"></div>
+        </div>
+
+        <button type="submit" class="btn btn-green">Записаться</button>
+        <div class="success-msg" id="successMsg"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>Адрес: [ВСТАВИТЬ АДРЕС]</div>
+      <div>Телефон: [ВСТАВИТЬ ТЕЛЕФОН]</div>
+      <div>Email: [ВСТАВИТЬ EMAIL]</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

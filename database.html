@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PATRIK ENGLISH — База покупок</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">PATRIK ENGLISH</a>
+      <nav class="nav">
+        <a href="index.html" class="btn btn-nav">Главная</a>
+        <a href="catalog.html" class="btn btn-nav">Каталог</a>
+        <a href="database.html" class="btn btn-nav active">База покупок</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <div class="db-header">
+        <h1>База покупок</h1>
+        <button type="button" class="btn btn-red" id="deleteAllBtn">Удалить все</button>
+      </div>
+
+      <div class="table-wrap">
+        <table class="db-table">
+          <thead>
+            <tr>
+              <th>ФИО</th>
+              <th>Телефон</th>
+              <th>Почта</th>
+              <th>Курс</th>
+            </tr>
+          </thead>
+          <tbody id="dbBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>Адрес: [ВСТАВИТЬ АДРЕС]</div>
+      <div>Телефон: [ВСТАВИТЬ ТЕЛЕФОН]</div>
+      <div>Email: [ВСТАВИТЬ EMAIL]</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
