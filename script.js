@@ -1,12 +1,9 @@
-// ==========================================
-// 1. КУРСЫ (добавляй или меняй сколько нужно)
-// ==========================================
 const COURSES = [
   {
     name: '[ВСТАВИТЬ НАЗВАНИЕ КУРСА 1]',
     price: '[ВСТАВИТЬ ЦЕНУ]',
     description: '[ВСТАВИТЬ ОПИСАНИЕ КУРСА 1]',
-    image: '' // путь к картинке, например: 'img/course1.jpg'
+    image: ''
   },
   {
     name: '[ВСТАВИТЬ НАЗВАНИЕ КУРСА 2]',
@@ -22,18 +19,14 @@ const COURSES = [
   }
 ];
 
-// ==========================================
-// 2. ЦЕНЫ ЗА 1 ЗАНЯТИЕ ДЛЯ КАЛЬКУЛЯТОРА
-// ==========================================
 const TARIFF_PRICES = {
-  profitable: 1000,  // Выгодный
-  comfortable: 1500, // Комфортный
-  intensive: 2000    // Усиленный
+  profitable: 1000,
+  comfortable: 1500,
+  intensive: 2000
 };
 
 const STORAGE_KEY = 'patrik_english_purchases';
 
-// --- СЛАЙДЕР ОТЗЫВОВ (Главная) ---
 const slides = document.querySelectorAll('.slide');
 const prevBtn = document.getElementById('prevReview');
 const nextBtn = document.getElementById('nextReview');
@@ -51,7 +44,6 @@ if (slides.length && prevBtn && nextBtn) {
   nextBtn.addEventListener('click', () => showSlide(currentSlide + 1));
 }
 
-// --- КАТАЛОГ КУРСОВ И КАЛЬКУЛЯТОР (Каталог) ---
 const coursesList = document.getElementById('coursesList');
 if (coursesList) {
   coursesList.innerHTML = COURSES.map((course) => {
@@ -91,7 +83,6 @@ if (calcDuration && calcCount && calcTariff && calcTotal) {
   updateCalc();
 }
 
-// --- СТРАНИЦА ЗАПИСИ И ВАЛИДАЦИЯ (Запись) ---
 const enrollForm = document.getElementById('enrollForm');
 const courseSelect = document.getElementById('course');
 
@@ -173,7 +164,6 @@ if (enrollForm && courseSelect) {
   });
 }
 
-// --- БАЗА ПОКУПОК И УДАЛЕНИЕ С ПОВОРОТОМ 360° ---
 const dbBody = document.getElementById('dbBody');
 const deleteAllBtn = document.getElementById('deleteAllBtn');
 
